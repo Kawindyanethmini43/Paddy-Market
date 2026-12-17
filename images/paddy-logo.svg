@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-labelledby="title">
+<title id="title">Paddy Market</title>
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0d7a3b"/><stop offset="1" stop-color="#06451f"/></linearGradient><linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ffe58a"/><stop offset="1" stop-color="#d9a51b"/></linearGradient></defs>
+<circle cx="60" cy="60" r="57" fill="#f4f8e9" stroke="#d8e8ce" stroke-width="3"/><circle cx="60" cy="60" r="48" fill="url(#g)"/>
+<path d="M60 91V36M60 70C42 65 31 52 29 36c17 1 29 11 31 27M60 59c2-18 14-30 31-33-1 18-12 30-31 33" fill="none" stroke="#d8f0c7" stroke-width="4" stroke-linecap="round"/>
+<g fill="url(#gold)"><ellipse cx="47" cy="28" rx="5" ry="10" transform="rotate(-38 47 28)"/><ellipse cx="60" cy="22" rx="5" ry="10"/><ellipse cx="73" cy="28" rx="5" ry="10" transform="rotate(38 73 28)"/><ellipse cx="35" cy="42" rx="5" ry="9" transform="rotate(-48 35 42)"/><ellipse cx="84" cy="42" rx="5" ry="9" transform="rotate(48 84 42)"/></g>
+<path d="M29 91q31 15 62 0" fill="none" stroke="url(#gold)" stroke-width="4" stroke-linecap="round"/><path d="M43 99h34" stroke="#d8f0c7" stroke-width="3" stroke-linecap="round"/>
+</svg>

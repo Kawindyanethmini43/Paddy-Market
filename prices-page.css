@@ -1,0 +1,49 @@
+/* Styles used only by prices.php */
+.prices-page-refresh{--price-green:#087a38;--price-deep:#06451f;--price-gold:#e6b832;--price-ink:#17291d;--price-muted:#68776b}
+.prices-page-refresh .prices-hero{padding:76px max(calc((100% - 1240px)/2),5%) 66px;background-image:linear-gradient(105deg,rgba(3,45,21,.94),rgba(7,93,40,.76)),url('images/farmer-hero.jpg');background-position:center 44%;border-radius:0 0 30px 30px}
+.prices-page-refresh .prices-hero h1{font-size:clamp(40px,5vw,64px);text-shadow:0 4px 20px #001b0c55}
+.prices-page-refresh .prices-hero p{max-width:690px;color:#e6f2e5;line-height:1.8;font-size:16px}
+.prices-page-refresh .prices-content{max-width:1240px;margin:30px auto 72px;padding:0 22px}
+.prices-page-refresh .price-path-banner{display:flex;align-items:center;gap:15px;margin:0 0 26px;padding:18px 21px;border:1px solid #ead58b;border-radius:19px;background:linear-gradient(100deg,#fff8df,#fffefa);box-shadow:0 9px 24px #8c6d1512}
+.prices-page-refresh .path-icon{width:50px;height:50px;flex:0 0 50px;display:grid;place-items:center;border-radius:16px;background:#f5e7b5;font-size:26px}
+.prices-page-refresh .path-step{margin-left:auto}
+.prices-page-refresh .variety-page-heading{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:25px 28px;margin-bottom:22px;border:1px solid #e3eadf;border-radius:22px;background:#ffffffed;box-shadow:0 10px 28px #17371c12}
+.prices-page-refresh .variety-page-heading h2{margin:8px 0;font:800 clamp(27px,3vw,36px) 'Playfair Display',serif;color:var(--price-ink)}
+.prices-page-refresh .variety-page-heading p{margin:0;color:var(--price-muted);font-size:14px}
+.prices-page-refresh .variety-count{flex:0 0 auto;padding:11px 16px;border-radius:30px;background:#edf5e8;color:var(--price-green);font-size:12px;font-weight:900}
+.prices-page-refresh .price-variety-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-bottom:55px}
+.prices-page-refresh .price-variety-card{display:flex;flex-direction:column;overflow:hidden;background:#fff;border:1px solid #e0e9dc;border-radius:23px;box-shadow:0 10px 28px rgba(17,55,27,.10);transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease}
+.prices-page-refresh .price-variety-card:hover{transform:translateY(-7px);border-color:#b7d5ad;box-shadow:0 20px 42px rgba(17,55,27,.18)}
+.prices-page-refresh .price-variety-image{height:225px;position:relative;overflow:hidden;background:#dfe9d8;isolation:isolate;line-height:0}
+.prices-page-refresh .price-variety-image img{position:absolute;inset:0;width:100%;height:100%;max-width:none;min-width:100%;object-fit:cover;object-position:center;display:block;border:0;margin:0;padding:0;background:transparent}
+
+
+.prices-page-refresh .price-variety-image img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .55s ease}
+.prices-page-refresh .price-variety-card:hover .price-variety-image img{transform:scale(1.07)}
+
+.prices-page-refresh .price-variety-info{display:flex;flex:1;flex-direction:column;align-items:stretch;padding:19px 20px 20px}
+.prices-page-refresh .variety-names{display:flex;flex-wrap:wrap;align-items:center;gap:7px 10px;margin-bottom:8px}
+.prices-page-refresh .name-si{font-family:"Noto Sans Sinhala","Nirmala UI",sans-serif;color:#087a38;font-size:13px;font-weight:800}
+.prices-page-refresh .name-ta{font-family:"Noto Sans Tamil","Latha",sans-serif;padding-left:10px;border-left:1px solid #dce6d8;color:#866719;font-size:13px;font-weight:700}
+.prices-page-refresh .price-variety-info h3{margin:0 0 8px;font:800 25px 'Playfair Display',serif;color:var(--price-ink)}
+.prices-page-refresh .price-variety-info p{min-height:38px;margin:0 0 17px;color:var(--price-muted);font-size:12px;line-height:1.6}
+.prices-page-refresh .price-view-link{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:auto;padding:13px 15px;border:1px solid #0a7839;border-radius:13px;background:linear-gradient(110deg,#0b8740,#075327);color:#fff;font-size:13px;font-weight:800;box-shadow:0 7px 17px #08752d28;transition:all .22s ease}
+.prices-page-refresh .price-view-link i{display:grid;place-items:center;width:26px;height:26px;border-radius:50%;background:#f2cf55;color:#3c310c;font-size:16px;font-style:normal}
+.prices-page-refresh .price-variety-card:hover .price-view-link{background:linear-gradient(110deg,#0b9748,#06451f);box-shadow:0 10px 22px #08752d42}
+.prices-page-refresh .selected-variety-label{display:flex;flex-wrap:wrap;align-items:center;gap:9px;margin:0 0 13px;padding:12px 16px;border:1px solid #cfe4c6;border-radius:13px;background:#edf7e9;color:#376342;font-size:10px;font-weight:800;letter-spacing:.8px}
+.prices-page-refresh .selected-language{font-family:"Noto Sans Sinhala","Noto Sans Tamil",sans-serif;margin-left:auto;color:#8a6a17;font-size:12px;letter-spacing:0}
+.prices-page-refresh .detail-language{font-family:"Noto Sans Sinhala","Noto Sans Tamil",sans-serif;margin-top:-7px;margin-bottom:9px;color:#8a6a17;font-size:14px;font-weight:700}
+.prices-page-refresh .detail-language span{padding:0 6px;color:#a9b6a5}
+.prices-page-refresh .variety-detail-top{border-radius:20px;box-shadow:0 10px 28px #17371c12}
+.prices-page-refresh .price-summary-row>div{border-radius:17px;box-shadow:0 7px 20px #17371c0c}
+.prices-page-refresh .price-buyer-card{border-radius:21px;box-shadow:0 10px 28px rgba(17,55,27,.10)}
+@media(max-width:900px){.prices-page-refresh .price-variety-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}.prices-page-refresh .price-variety-image{height:205px}}
+@media(max-width:600px){.prices-page-refresh .prices-hero{padding:45px 19px 42px;border-radius:0 0 22px 22px}.prices-page-refresh .prices-hero h1{font-size:39px}.prices-page-refresh .prices-hero p{font-size:14px}.prices-page-refresh .prices-content{padding:0 13px;margin:19px auto 52px}.prices-page-refresh .price-path-banner{gap:10px;padding:13px;border-radius:15px}.prices-page-refresh .path-icon{width:41px;height:41px;flex-basis:41px;font-size:21px}.prices-page-refresh .price-path-banner strong{font-size:12px}.prices-page-refresh .price-path-banner small{font-size:10px}.prices-page-refresh .path-step{display:none}.prices-page-refresh .variety-page-heading{align-items:flex-start;flex-direction:column;padding:19px;margin-bottom:15px}.prices-page-refresh .variety-page-heading h2{font-size:27px}.prices-page-refresh .price-variety-grid{grid-template-columns:1fr;gap:15px}.prices-page-refresh .price-variety-card{border-radius:19px}.prices-page-refresh .price-variety-image{height:205px}.prices-page-refresh .price-variety-info{padding:16px}.prices-page-refresh .price-variety-info p{min-height:0}.prices-page-refresh .selected-language{width:100%;margin:0 0 0 18px}.prices-page-refresh .variety-detail-top{grid-template-columns:1fr;gap:14px;padding:18px}.prices-page-refresh .price-summary-row{grid-template-columns:1fr;gap:9px}}
+@media(prefers-reduced-motion:reduce){.prices-page-refresh .price-variety-card,.prices-page-refresh .price-variety-image img,.prices-page-refresh .price-view-link{transition:none}}
+
+/* Small-screen refinements for the Paddy Prices page */
+@media(max-width:760px){
+ .prices-page-refresh{overflow:hidden}.prices-page-refresh .prices-hero{margin-top:0;padding:38px 17px 34px}.prices-page-refresh .prices-hero h1{font-size:clamp(32px,9vw,40px);line-height:1.12}.prices-page-refresh .prices-hero p{font-size:14px;line-height:1.65}
+ .prices-page-refresh .prices-content{padding:0 12px;margin:17px auto 42px}.prices-page-refresh .price-path-banner{align-items:flex-start}.prices-page-refresh .variety-page-heading{padding:17px}.prices-page-refresh .price-variety-grid{grid-template-columns:1fr;gap:14px}.prices-page-refresh .price-variety-card{width:100%;min-width:0}.prices-page-refresh .price-variety-image{height:clamp(175px,54vw,225px)}.prices-page-refresh .price-variety-info{padding:15px}.prices-page-refresh .price-variety-info h3{font-size:23px}.prices-page-refresh .price-view-link{min-height:46px;font-size:13px}.prices-page-refresh .selected-variety-label{font-size:9px;line-height:1.5;letter-spacing:.3px}.prices-page-refresh .selected-language{margin-left:0;width:100%}.prices-page-refresh .variety-detail-top{grid-template-columns:1fr;padding:16px}.prices-page-refresh .variety-detail-top .btn{justify-self:start;width:auto;max-width:100%}.prices-page-refresh .price-summary-row{grid-template-columns:1fr;gap:9px}.prices-page-refresh .price-buyer-card{padding:15px;min-width:0}.prices-page-refresh .price-card-heading{flex-wrap:wrap}.prices-page-refresh .buyer-meta{overflow-wrap:anywhere}
+}
+@media(max-width:380px){.prices-page-refresh .prices-hero h1{font-size:32px}.prices-page-refresh .price-path-banner{padding:11px}.prices-page-refresh .price-variety-image{height:180px}}
